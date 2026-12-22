@@ -1,0 +1,60 @@
+.container{
+    width: 50%;
+    margin-left: 8%;
+    margin-top: 100px;
+   
+    .text{
+        h2{
+            text-transform: capitalize;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 24px;
+            color: #38bdf8;
+        }
+        h1{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 42px;
+            margin-top: 10px;
+            span{
+                color: #38bdf8;
+            }
+        }
+        h3{
+            font-family: Arial, Helvetica, sans-serif;
+            color: #94a3b8;
+            margin-top: 10px;
+        }
+        p{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 16px;
+            color: #cbd5e1;
+            margin-top: 20px;
+            text-align: justify;
+        }
+    }
+    .btn{
+        button{
+            padding: 12px 30px;
+            margin-top: 25px;
+            background: #38bdf8;
+            color: #020617;
+            border: none;
+            border-radius: 30px;
+            font-size: 16px;
+            text-transform: capitalize;
+        }
+        button:hover{
+            background: #e2e8f0;
+        }
+    }
+    .image{
+        img{
+            height: 300px;
+            width: 300px;
+            border: 5px solid #38bdf8;
+            border-radius: 50%;
+            position: relative;
+            left: 110%;
+            bottom: 320px;
+        }
+    }
+}
